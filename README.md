@@ -15,7 +15,7 @@ and horizontal-line printing, plus PSD-to-web design exercises
 
 ## Stack after modernization
 
-- PHP 8.2 (installed at `D:\PHP\8.2.11`) — verified with `php -l`
+- PHP 8.2 — verified with `php -l`
   (0 failures) and live page checks; no database involved
 - HTML companions modernized in place: responsive viewport metas and
   real `<title>`s added where missing (8 files)
